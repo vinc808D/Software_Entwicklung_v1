@@ -24,6 +24,7 @@ if (!staffPassword) {
 }
 
 const app = await createApp({ config: restaurant, menu, dataDir, staffPassword });
+//const app = await createApp({ config: restaurant, menu, dataDir, staffPassword });
 
 export const config = { path: '/api/*' };
 
